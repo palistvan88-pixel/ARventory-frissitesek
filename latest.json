@@ -1,19 +1,19 @@
 {
-  "version": "0.12.0",
-  "notes": "Nyugtagyűjtők, tárhelyhasználat választó, 0 készlet szűrő, profilkép, szerkeszthető import hibás sorok kihagyásával, verzió és frissítés a belépésnél, rendezettebb beállítások.",
-  "pub_date": "2026-11-28T15:19:51.364Z",
+  "version": "0.13.0",
+  "notes": "Cikktörzs és PDA Cikktörzs gyűjtő (netes kereséssel), Készletkiolvasás a gépen és a PDA-n, PDA belépő diavetítés.",
+  "pub_date": "2026-11-28T19:19:35.870Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGpZV1czNTJ0YTlqLzVCaWZoaWpkUCsydTJVVHFGdWx2WkdWRkRHd2lnZGk4S1UxSEtpaDA2L2JMU0lKNWVSSkFUNWRhNGErVHBnTzlPemJzc1NCTXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc5MTkwCWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjEyLjAuYXBwLnRhci5negpsNkNSeHZKZS9OZjRHVDB6aUR4ZHhXVmdhK3JDU2M4dTVpajdOTGRGNnJ3cXZBdUk5cVEzYjNudHY3YkRrNnp0TU9mRXBSbFh0bVRhdm9NWkNiR1VDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.12.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHRQOTdIMitrZGRqaHFnc2FuK1Z6NWVqcXJNTzNuelJvcllsaDFUWm1mMExGQnhCU1kzVUZKMmdlZ3kvZEZVQVFkeExhYnl2TmdFblVtZ2lFMmpSRFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNTc0CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjEzLjAuYXBwLnRhci5negovc0lmcUdKeHA5NWt4K2FWWDQ2L0EyYzZwVWVscGdEWC9hL2lwallSVVZUMzViTnJma2kwdDhEMFRxaEpVK05kY2xrVzUwK1R1dU9wclptMmpMSEhBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.13.0.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGpZV1czNTJ0YTlqLzVCaWZoaWpkUCsydTJVVHFGdWx2WkdWRkRHd2lnZGk4S1UxSEtpaDA2L2JMU0lKNWVSSkFUNWRhNGErVHBnTzlPemJzc1NCTXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc5MTkwCWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjEyLjAuYXBwLnRhci5negpsNkNSeHZKZS9OZjRHVDB6aUR4ZHhXVmdhK3JDU2M4dTVpajdOTGRGNnJ3cXZBdUk5cVEzYjNudHY3YkRrNnp0TU9mRXBSbFh0bVRhdm9NWkNiR1VDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.12.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHRQOTdIMitrZGRqaHFnc2FuK1Z6NWVqcXJNTzNuelJvcllsaDFUWm1mMExGQnhCU1kzVUZKMmdlZ3kvZEZVQVFkeExhYnl2TmdFblVtZ2lFMmpSRFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNTc0CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjEzLjAuYXBwLnRhci5negovc0lmcUdKeHA5NWt4K2FWWDQ2L0EyYzZwVWVscGdEWC9hL2lwallSVVZUMzViTnJma2kwdDhEMFRxaEpVK05kY2xrVzUwK1R1dU9wclptMmpMSEhBdz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.13.0.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGx3UldvM0J0K2NzYVdRQy9zYk54SVA1TzVncVZLckE0SklseUZ6Smx1STBIcWtXMEdGeVIzM3o4UTVlV21qay9QZWZDdDFGc2lPVFNQTVFQS2s2dndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc5MTkwCWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xMi4wLXRlbGVwaXRvLmV4ZQp5cXh3QlY4ZWw3cVgvSzlZWGlXeDZNVE9kTVZGSWQ3ZG9HQ3JacTIzb0NEUU1ZU3ZUTHV1TWZ4QkJ5c0ZKKzFEM0ZZcjhRNWhaWnNvb08xQTB6QTNBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.12.0-telepito.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHBCekJUcm9iUFFKbG52ZDI0am9MYnFtNHRRTUtyakVRam9PYi9YbktyU3RtVVVLSlU5Tjg0R01kYUs4MkcreWVwKzhuSnFIYjFKSEhFRkM4NWdpUFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNTc1CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xMy4wLXRlbGVwaXRvLmV4ZQpFbW9icVNacHZ3VlRTY0lsekZVU1pDYzZmNlhHVUpscVZWalYzcEFUZDZacGQvNm90eDNHWllpUHZnK1JOK1VuRFN0SExBbHpHRUVLVkZ5S3lhSnZDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.13.0-telepito.exe"
     }
   }
 }
