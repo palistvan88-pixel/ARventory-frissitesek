@@ -1,18 +1,18 @@
 {
   "version": "0.13.0",
   "notes": "Cikktörzs és PDA Cikktörzs gyűjtő (netes kereséssel), Készletkiolvasás a gépen és a PDA-n, PDA belépő diavetítés.",
-  "pub_date": "2026-11-28T19:19:35.870Z",
+  "pub_date": "2026-11-28T19:20:58.869Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHRQOTdIMitrZGRqaHFnc2FuK1Z6NWVqcXJNTzNuelJvcllsaDFUWm1mMExGQnhCU1kzVUZKMmdlZ3kvZEZVQVFkeExhYnl2TmdFblVtZ2lFMmpSRFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNTc0CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjEzLjAuYXBwLnRhci5negovc0lmcUdKeHA5NWt4K2FWWDQ2L0EyYzZwVWVscGdEWC9hL2lwallSVVZUMzViTnJma2kwdDhEMFRxaEpVK05kY2xrVzUwK1R1dU9wclptMmpMSEhBdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGxHWHp4ZHRqckIwVVYwRThmM0pUUFJqMHBZK1p0M2RTT0tlZmRDUVZNb0FsMFJiTWxreTJXZjk0OCswYmVjUlNlNTBMZG01N2ZNRDF6Sjl1SHIxa0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNjU3CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjEzLjAuYXBwLnRhci5nego3dEQ0U3ozVXFURWtZNGg2eDcvK2VlaVBmVzZ0TDZEektUN3pLT2J5WnBrNUJhNGhmU0p2bHdvSHVtcFpPWHB5SzR2ZHlFWFMzaFJxaUNsczlyay9CUT09Cg==",
       "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.13.0.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHRQOTdIMitrZGRqaHFnc2FuK1Z6NWVqcXJNTzNuelJvcllsaDFUWm1mMExGQnhCU1kzVUZKMmdlZ3kvZEZVQVFkeExhYnl2TmdFblVtZ2lFMmpSRFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNTc0CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjEzLjAuYXBwLnRhci5negovc0lmcUdKeHA5NWt4K2FWWDQ2L0EyYzZwVWVscGdEWC9hL2lwallSVVZUMzViTnJma2kwdDhEMFRxaEpVK05kY2xrVzUwK1R1dU9wclptMmpMSEhBdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGxHWHp4ZHRqckIwVVYwRThmM0pUUFJqMHBZK1p0M2RTT0tlZmRDUVZNb0FsMFJiTWxreTJXZjk0OCswYmVjUlNlNTBMZG01N2ZNRDF6Sjl1SHIxa0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNjU3CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjEzLjAuYXBwLnRhci5nego3dEQ0U3ozVXFURWtZNGg2eDcvK2VlaVBmVzZ0TDZEektUN3pLT2J5WnBrNUJhNGhmU0p2bHdvSHVtcFpPWHB5SzR2ZHlFWFMzaFJxaUNsczlyay9CUT09Cg==",
       "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.13.0.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHBCekJUcm9iUFFKbG52ZDI0am9MYnFtNHRRTUtyakVRam9PYi9YbktyU3RtVVVLSlU5Tjg0R01kYUs4MkcreWVwKzhuSnFIYjFKSEhFRkM4NWdpUFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNTc1CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xMy4wLXRlbGVwaXRvLmV4ZQpFbW9icVNacHZ3VlRTY0lsekZVU1pDYzZmNlhHVUpscVZWalYzcEFUZDZacGQvNm90eDNHWllpUHZnK1JOK1VuRFN0SExBbHpHRUVLVkZ5S3lhSnZDQT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGpTSzZHeTVDUzYxcVBSWFIwaUNidWYveHhkM1lmWTU3eCtZaVhCbnFuYVN2T3RSR09IbFB6VDlzd2FCQ3FzTzEzM1A0dm8rbkFqVEJtaHdLNDhoRVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNjU4CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xMy4wLXRlbGVwaXRvLmV4ZQpiMktUajZKTm82SFFGd3czYkl2UkFsYzVCbjVCdDBHUGVZN2F4VEJBcElXcWQxK2xjU3ZueXFJOTlKRzYzYk91WGdJSWV5WmpYY1JJRFRCNlNvMkREQT09Cg==",
       "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.13.0-telepito.exe"
     }
   }
