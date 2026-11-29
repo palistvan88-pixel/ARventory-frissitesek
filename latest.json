@@ -1,19 +1,19 @@
 {
-  "version": "0.13.0",
-  "notes": "Cikktörzs és PDA Cikktörzs gyűjtő (netes kereséssel), Készletkiolvasás a gépen és a PDA-n, PDA belépő diavetítés.",
-  "pub_date": "2026-11-28T19:20:58.869Z",
+  "version": "0.14.0",
+  "notes": "0.14.0: naptár saját eseményekkel, jegyzetek és új csempék, infóbuborékok, NFC belépőkártya, Touch ID, katalógus PDF, könyvelői levél PDF-melléklettel.",
+  "pub_date": "2026-11-29T20:10:56.978Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGxHWHp4ZHRqckIwVVYwRThmM0pUUFJqMHBZK1p0M2RTT0tlZmRDUVZNb0FsMFJiTWxreTJXZjk0OCswYmVjUlNlNTBMZG01N2ZNRDF6Sjl1SHIxa0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNjU3CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjEzLjAuYXBwLnRhci5nego3dEQ0U3ozVXFURWtZNGg2eDcvK2VlaVBmVzZ0TDZEektUN3pLT2J5WnBrNUJhNGhmU0p2bHdvSHVtcFpPWHB5SzR2ZHlFWFMzaFJxaUNsczlyay9CUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.13.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGtBMURIRzdIVEgzSlpYMXd3TmJZTUw0d2xDQm5NWkhiSEsydUdGaEtoazQ1bE40QTdYK3VXWnRkMnJlVHR5SUJDRG1STEs5U1FWbWNpOUlrSDJ5V0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgzMDU1CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE0LjAuYXBwLnRhci5nego1NFRhZGxBT0JVRkdnQzk3dkRadXlPcU9RYUh6R2E5N3BYT21rdUszUWhmSGJ6eXZvbkxYdVVWV0hPMFg1OHlwY2Rld21oRlluOVNCSSt3dmRRZU9Edz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.14.0.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGxHWHp4ZHRqckIwVVYwRThmM0pUUFJqMHBZK1p0M2RTT0tlZmRDUVZNb0FsMFJiTWxreTJXZjk0OCswYmVjUlNlNTBMZG01N2ZNRDF6Sjl1SHIxa0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNjU3CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjEzLjAuYXBwLnRhci5nego3dEQ0U3ozVXFURWtZNGg2eDcvK2VlaVBmVzZ0TDZEektUN3pLT2J5WnBrNUJhNGhmU0p2bHdvSHVtcFpPWHB5SzR2ZHlFWFMzaFJxaUNsczlyay9CUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.13.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGtBMURIRzdIVEgzSlpYMXd3TmJZTUw0d2xDQm5NWkhiSEsydUdGaEtoazQ1bE40QTdYK3VXWnRkMnJlVHR5SUJDRG1STEs5U1FWbWNpOUlrSDJ5V0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgzMDU1CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE0LjAuYXBwLnRhci5nego1NFRhZGxBT0JVRkdnQzk3dkRadXlPcU9RYUh6R2E5N3BYT21rdUszUWhmSGJ6eXZvbkxYdVVWV0hPMFg1OHlwY2Rld21oRlluOVNCSSt3dmRRZU9Edz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.14.0.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGpTSzZHeTVDUzYxcVBSWFIwaUNidWYveHhkM1lmWTU3eCtZaVhCbnFuYVN2T3RSR09IbFB6VDlzd2FCQ3FzTzEzM1A0dm8rbkFqVEJtaHdLNDhoRVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNjU4CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xMy4wLXRlbGVwaXRvLmV4ZQpiMktUajZKTm82SFFGd3czYkl2UkFsYzVCbjVCdDBHUGVZN2F4VEJBcElXcWQxK2xjU3ZueXFJOTlKRzYzYk91WGdJSWV5WmpYY1JJRFRCNlNvMkREQT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.13.0-telepito.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGxwY3FweEk3ODRRNk9TZ3BWVjl5SHdodTBsMFpINkd6UWZoYlphL3dqNFhvQ3JDbW41VTZnZFRUMVc0Mkl4STlDNzl1dDZJSE1hQmNmTDJNRGZIekFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgzMDU2CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xNC4wLXRlbGVwaXRvLmV4ZQpPTjVQSXBQVVRsZHZNMVNhV3VzN2RnT3VlaWpIV0FPbVVybjF6SGNQa21CNWN0VDZJeldVNk1DcjlRUnltakc1V1pzVU9PQkhyUTU0L1crcElQTlNDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.14.0-telepito.exe"
     }
   }
 }
