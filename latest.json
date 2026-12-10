@@ -1,19 +1,19 @@
 {
-  "version": "0.14.0",
-  "notes": "0.14.0: naptár saját eseményekkel, jegyzetek és új csempék, infóbuborékok, NFC belépőkártya, Touch ID, katalógus PDF, könyvelői levél PDF-melléklettel.",
-  "pub_date": "2026-11-29T20:10:56.978Z",
+  "version": "0.15.0",
+  "notes": "Értékesítés főmenü és Kassza, kártyás fizetés SumUp Solón, csempés nyomtatóválasztás közvetlen nyomtatással.",
+  "pub_date": "2026-12-10T17:34:55.830Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGtBMURIRzdIVEgzSlpYMXd3TmJZTUw0d2xDQm5NWkhiSEsydUdGaEtoazQ1bE40QTdYK3VXWnRkMnJlVHR5SUJDRG1STEs5U1FWbWNpOUlrSDJ5V0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgzMDU1CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE0LjAuYXBwLnRhci5nego1NFRhZGxBT0JVRkdnQzk3dkRadXlPcU9RYUh6R2E5N3BYT21rdUszUWhmSGJ6eXZvbkxYdVVWV0hPMFg1OHlwY2Rld21oRlluOVNCSSt3dmRRZU9Edz09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.14.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGlzbHdjNVlLaWdpUFV3TEM0VmRIczZNOEgxcGVHUUVXcFA5NmorQWR1S0Nhd3Izd1FHd2RhSU8rK3NscEhJUG5TeDN0enQrUCtZQjBVditKU0cwcGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI0MDk0CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE1LjAuYXBwLnRhci5negorenVYSlhhVnFiSXY2eUovM1RKTUViNWJZZldEOGxBR3VKakYyVmZKWnMyOG1zNTd6UEg5WWJUdW5WZFhSMll5bWxCeHErelpTWEdLT1pJMVNHUk9EZz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.15.0.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGtBMURIRzdIVEgzSlpYMXd3TmJZTUw0d2xDQm5NWkhiSEsydUdGaEtoazQ1bE40QTdYK3VXWnRkMnJlVHR5SUJDRG1STEs5U1FWbWNpOUlrSDJ5V0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgzMDU1CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE0LjAuYXBwLnRhci5nego1NFRhZGxBT0JVRkdnQzk3dkRadXlPcU9RYUh6R2E5N3BYT21rdUszUWhmSGJ6eXZvbkxYdVVWV0hPMFg1OHlwY2Rld21oRlluOVNCSSt3dmRRZU9Edz09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.14.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGlzbHdjNVlLaWdpUFV3TEM0VmRIczZNOEgxcGVHUUVXcFA5NmorQWR1S0Nhd3Izd1FHd2RhSU8rK3NscEhJUG5TeDN0enQrUCtZQjBVditKU0cwcGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI0MDk0CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE1LjAuYXBwLnRhci5negorenVYSlhhVnFiSXY2eUovM1RKTUViNWJZZldEOGxBR3VKakYyVmZKWnMyOG1zNTd6UEg5WWJUdW5WZFhSMll5bWxCeHErelpTWEdLT1pJMVNHUk9EZz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.15.0.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGxwY3FweEk3ODRRNk9TZ3BWVjl5SHdodTBsMFpINkd6UWZoYlphL3dqNFhvQ3JDbW41VTZnZFRUMVc0Mkl4STlDNzl1dDZJSE1hQmNmTDJNRGZIekFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTgzMDU2CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xNC4wLXRlbGVwaXRvLmV4ZQpPTjVQSXBQVVRsZHZNMVNhV3VzN2RnT3VlaWpIV0FPbVVybjF6SGNQa21CNWN0VDZJeldVNk1DcjlRUnltakc1V1pzVU9PQkhyUTU0L1crcElQTlNDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.14.0-telepito.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHVucWhOWGg5UjRxUjhJeVpWczFHeWljdzRCcDU2bkR1b05kampHRURTWG9UT0ZPVmZMZmZvcy9mRkpTd2dkQXFUUmFHR21lbXRFOVpHYlJMeG92NEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTI0MDk1CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xNS4wLXRlbGVwaXRvLmV4ZQpoSG5hMExCVW9hdjl3NEt5elFPc2VqeDRBOW9pcnk3MUpSZWpRaTh5b3VMZFdNWnlTczJobDR0dURrT2ZmNnRmZ2JsaEE1TXRFbVBVcEhhc2E3dmJEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.15.0-telepito.exe"
     }
   }
 }
