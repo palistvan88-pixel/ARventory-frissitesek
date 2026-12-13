@@ -1,19 +1,19 @@
 {
-  "version": "0.17.2",
-  "notes": "Kép és ár: saját ikon, a sorok megnyithatók szerkesztésre. Netes kép- és árkeresés angolul is. Belépés: NFC gomb kivéve. Frissítés: nincs több 404 hiba közvetlenül kiadás után.",
-  "pub_date": "2026-12-13T15:13:13.973Z",
+  "version": "0.17.4",
+  "notes": "Böngészős PDA: képkeresés a neten (5 kép), lézeres olvasó mező nélkül is. Bevételezés: a PDA-táblázat fejléce görgetéskor nem csúszik a sorokba.",
+  "pub_date": "2026-12-13T15:53:56.558Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHBGQUhwMUM2dXZGL2Q0Y2ptcU1vODR6MzNMUTRJK1R6S0RLMzVNaFIyUGg5NWZ0SW10YTRVRnZncnpVWVB3UjUvWHVORlF3WUxHYkJiTG1Gc1daL0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0NzkyCWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE3LjIuYXBwLnRhci5negpSd0J5V3FVejRHeXZBb2FrRHJkU1ZQcStsQVFMZVJ4akpQSGpCcDlmN2pOUWdnSmlicjVQcU15V1V3anE5YkUrbzNvcURJYnUxTks2K093eXZLcmVCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.17.2.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHFyVXpvd2FKU080dkk4a3N5cnNoTWdxcGF3UmwvM0dPSmZQVmZTbUsybytMQUd3dUtqWUtiNWZsbnliaWJRbk9JbVYyTUI5TmNabWdlK0JWYzRSTWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc3MjM1CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE3LjQuYXBwLnRhci5negpDS2FsWEt6RWdsVzAvdHVDcEdST3VqQ3Y1Ri8xRWRYc3czY3Qxemk1YXRuZXpWWWpPc28wYmpwUzR6c2tXTklNYXFuenI1ZXN5UHFWOE04bUdrMWJCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.17.4.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHBGQUhwMUM2dXZGL2Q0Y2ptcU1vODR6MzNMUTRJK1R6S0RLMzVNaFIyUGg5NWZ0SW10YTRVRnZncnpVWVB3UjUvWHVORlF3WUxHYkJiTG1Gc1daL0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0NzkyCWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE3LjIuYXBwLnRhci5negpSd0J5V3FVejRHeXZBb2FrRHJkU1ZQcStsQVFMZVJ4akpQSGpCcDlmN2pOUWdnSmlicjVQcU15V1V3anE5YkUrbzNvcURJYnUxTks2K093eXZLcmVCUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.17.2.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHFyVXpvd2FKU080dkk4a3N5cnNoTWdxcGF3UmwvM0dPSmZQVmZTbUsybytMQUd3dUtqWUtiNWZsbnliaWJRbk9JbVYyTUI5TmNabWdlK0JWYzRSTWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc3MjM1CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE3LjQuYXBwLnRhci5negpDS2FsWEt6RWdsVzAvdHVDcEdST3VqQ3Y1Ri8xRWRYc3czY3Qxemk1YXRuZXpWWWpPc28wYmpwUzR6c2tXTklNYXFuenI1ZXN5UHFWOE04bUdrMWJCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.17.4.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHFmMVFZWk9ybjA0MDllZjdsNllnQzA2SGJBckU2eWh2VmQ0ckF6d3NhakJ0elB2WnZLbWdvaCtkTitOdkdua1RBMElwSFFLai9EME5XYXpuMmRFbWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc0NzkzCWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xNy4yLXRlbGVwaXRvLmV4ZQpTa0thYmE2WnkveTZmV1J0MncrTWFqVnFIdmtNWlhYRjRDL1FhVzRDNEZtMDdpczdweCtzejhzMTBuTHpSa012Nk1RNk5qMm01UW5VcllOaWhqZzdCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.17.2-telepito.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGpzU1JYTTc2Skl6WUY0aXpHZkJMTUhKY0x4RXZQL1RjZ2ozZFRNdkhsVGlGbEJOWXlvZ3N0WUJnSk55MlBtZjJ6aE9CdXNFL1dXYzVwY3Q3cUhYNHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTc3MjM1CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xNy40LXRlbGVwaXRvLmV4ZQpOREpjT2QwcFhPbld5bFoydFc4U1YrVjFlYll6dTlZc3I0RVIreGJoNE53MVJ5WFNhdU5NV284TkZ6ZmErZWJJVmNYNmdhYWk4WjJjR0lPLy9LcHVBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.17.4-telepito.exe"
     }
   }
 }
