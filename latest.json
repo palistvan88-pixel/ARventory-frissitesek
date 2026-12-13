@@ -1,19 +1,19 @@
 {
-  "version": "0.17.0",
-  "notes": "A telefon lett a PDA (alkalmazás nélkül), vevői kijelző, netes árfigyelés, képkeresés, cikktörzs mentése képekkel.",
-  "pub_date": "2026-12-13T13:33:20.374Z",
+  "version": "0.17.1",
+  "notes": "Új Kép és ár fül (képkeresés, árkeresés, tömeges jóváhagyás), pontosabb képkeresés, közvetlen nyomtatás Windowson, automatikus mentés alapból.",
+  "pub_date": "2026-12-13T14:16:33.965Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySG1tUXdHQkNQalNpZFJiclV6WXJoNmtVR3B6Rko5QWFZdHNFdmVaU0RKbWpDZ2FaaXZDV1dvbjN6YzJuSHloUDM3UWovWG1zSlNDYitYWFo4MWovRGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY4Nzk5CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE3LjAuYXBwLnRhci5negpxZXg4ZFBZN2QyaG5UZklLU2dVeE1IWlE5Q1daZ1I2YzhRRkMzVTVQbG1NNCtSakZGVzNDRnFDbkRuTXp3VElmZVlGeU9PalBoNDVrZGVqQ2t0cS9CUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.17.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGhhSmprcDEwQUd6RDhYZTd1bkMvVUdOaHpiVUw1VDlKNGIzTEZJMS9kaVkxaXFuanZlODdZUGJPRVZ0UHBGTnFTcTdNOTRURUpVV1dFRmdWQjFnZHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcxMzkyCWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE3LjEuYXBwLnRhci5negpUellnRnZNUlB2dFFRcis3a0lid25VNFVHdW5RQ0dHeEV3K0RlQzBaeW5ZcE1VMWxXVTYzU1VRQXJiWmtuQUVnQ0JjcWhEalFYSWJDSFZjK040V3NCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.17.1.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySG1tUXdHQkNQalNpZFJiclV6WXJoNmtVR3B6Rko5QWFZdHNFdmVaU0RKbWpDZ2FaaXZDV1dvbjN6YzJuSHloUDM3UWovWG1zSlNDYitYWFo4MWovRGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY4Nzk5CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE3LjAuYXBwLnRhci5negpxZXg4ZFBZN2QyaG5UZklLU2dVeE1IWlE5Q1daZ1I2YzhRRkMzVTVQbG1NNCtSakZGVzNDRnFDbkRuTXp3VElmZVlGeU9PalBoNDVrZGVqQ2t0cS9CUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.17.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGhhSmprcDEwQUd6RDhYZTd1bkMvVUdOaHpiVUw1VDlKNGIzTEZJMS9kaVkxaXFuanZlODdZUGJPRVZ0UHBGTnFTcTdNOTRURUpVV1dFRmdWQjFnZHdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcxMzkyCWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjE3LjEuYXBwLnRhci5negpUellnRnZNUlB2dFFRcis3a0lid25VNFVHdW5RQ0dHeEV3K0RlQzBaeW5ZcE1VMWxXVTYzU1VRQXJiWmtuQUVnQ0JjcWhEalFYSWJDSFZjK040V3NCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.17.1.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGxOWlhRK00xOWhjYWRoc3EzNHpwQkNNeExJZTB3TUkxWmFXdXZEdTFnN2pOYnRxZ0lEYkdpTTZUTkNCc1R2NTN0Q3RKMnIwa3VxQURDYnFncjA3TlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTY4Nzk5CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xNy4wLXRlbGVwaXRvLmV4ZQp4dERCdzJ6OEdnTzZuTEQrK0xOMU5EUnNqa1QzMWxCejJQK0EvdEEraEtiemcwandJdmt0a3d3elJsbmhNQ0JoQjVkSStCblMzKzJpQlNLTWNRT0JBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.17.0-telepito.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHAzVzg2c1ZTakFZUFFkNXl2L1RtZXk3Z1BOL212NERocHdoRGR0ejRmRkZPeWd3YS9sTzNhdHJhUUZSVHlXZVJEQjRKcGt2eW9nQ2FtM0YxQm1UMlFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTcxMzkzCWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4xNy4xLXRlbGVwaXRvLmV4ZQpVajRMcXVSK2J0QlZuSGJMYUpwZncyaDBTdnlMSjdXeVU2MzFyNGZqV1dEdHBoOWtMWjcxeDJ1TGovQTF0YU9BQXFYS1J4WlAzdTBNV0E3YnVYbDdCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.17.1-telepito.exe"
     }
   }
 }
