@@ -1,19 +1,19 @@
 {
-  "version": "0.20.0",
-  "notes": "Kassza: külön kosarak, eladás készlet nélkül, Solo-állapot; egy közös csatlakozó QR (a tanúsítványt újra kell telepíteni a tableten/telefonon); Most belépve áttekintés; biztonsági javítások; mentés második mappába.",
-  "pub_date": "2026-12-17T09:45:34.313Z",
+  "version": "0.21.0",
+  "notes": "Új megjelenés, Kép és ár soronkénti kép-, ár- és kézi ármezővel, hibás PDA-bevételezési sorok jelölése, böngészős PDA: automatikus netes keresés, fókusz a vonalkódmezőben.",
+  "pub_date": "2026-12-18T20:39:07.233Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGxFcUZNbndKTXRlY0xuUnduZmNRSEFIS1U2YlA2RkNEVUNGVDdDNVFIWi9jc0tvb3JLcWRJSEpFMXlWZmh0U2lORFo2YWROUy85VEczNDVCU09LSUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAwNzMzCWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjIwLjAuYXBwLnRhci5nego4MTRXUlpWeG5mOGt6MjlVS3ZDc2dvVDFZUVJDOExpbGxxQ3M2M082WGhJNGhaVlUwU3owQkdaMFIzVitkYkRwam5ydEovd20yYVlEby9nSkNKWkVBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.20.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHNsbTcyNUFJRmNwVFViWUJBSHd1NkdMbHBCaUxGWDVzTjFvKzdUZERRT1pVVFVRNVhSMjRZem0xbktYaTdLQzdnencyWUVjbW03Wm54QUlIKzNqTGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI2MzQ2CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjIxLjAuYXBwLnRhci5negpZTGJhdGxHa0dVZXlEYjJxRExUTHdpNDZnKzhrZFlQUWF6MW42NFV5cGpoaEVhSHlHZTVhYStVcEtZUmhKQVZKQTdBMWRIT1Y0b0ZLbVdIWWdkaGZCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.21.0.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGxFcUZNbndKTXRlY0xuUnduZmNRSEFIS1U2YlA2RkNEVUNGVDdDNVFIWi9jc0tvb3JLcWRJSEpFMXlWZmh0U2lORFo2YWROUy85VEczNDVCU09LSUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAwNzMzCWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjIwLjAuYXBwLnRhci5nego4MTRXUlpWeG5mOGt6MjlVS3ZDc2dvVDFZUVJDOExpbGxxQ3M2M082WGhJNGhaVlUwU3owQkdaMFIzVitkYkRwam5ydEovd20yYVlEby9nSkNKWkVBQT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.20.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHNsbTcyNUFJRmNwVFViWUJBSHd1NkdMbHBCaUxGWDVzTjFvKzdUZERRT1pVVFVRNVhSMjRZem0xbktYaTdLQzdnencyWUVjbW03Wm54QUlIKzNqTGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI2MzQ2CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjIxLjAuYXBwLnRhci5negpZTGJhdGxHa0dVZXlEYjJxRExUTHdpNDZnKzhrZFlQUWF6MW42NFV5cGpoaEVhSHlHZTVhYStVcEtZUmhKQVZKQTdBMWRIT1Y0b0ZLbVdIWWdkaGZCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.21.0.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHEwbEZNSUUvaXhCOGF4VXlLQlBpQjdXaVpKNEF5OXZHa2IweW9oR1VpK2s3azhFMFZadExuVDRWWXg2dzNybXpGK2gzamxmc1dTWkpkRUplWUdISEFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTAwNzMzCWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4yMC4wLXRlbGVwaXRvLmV4ZQp0ZmhuNXBJTjdoeVZmMDZGamZEOGF3VU9KVE1BODMwWUM4OVc5WWNGUjNCVTR3QzlaUDlTckxsaUpUZHNJQ1FqV1c2OE9rQWl3VlAxdGljSDUyejVCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.20.0-telepito.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHBDaEQ2MXVYK1N3RGMyWWc5amRBdnlqK1YvWVpUUk5DL3htVmd3clllclpIQ3l0WDM4THVBL2hPV3p3MXVleHlVdGlkRG5heTJYV0g4SlZ2TkJGOFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjI2MzQ2CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4yMS4wLXRlbGVwaXRvLmV4ZQpCVTZ0UTBSMDNxTTJtUkh5b2V3Zk4vOGZpTTRreXlHSXo0c0hRekdFdWlUS0pkNUdlY2svMXpwMERvUkpqTnZJdUsrS3JTRUZjSkVGRjFnRDh0TVlDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.21.0-telepito.exe"
     }
   }
 }
