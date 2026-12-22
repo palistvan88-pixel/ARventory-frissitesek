@@ -1,19 +1,19 @@
 {
-  "version": "0.23.0",
-  "notes": "Bluetooth-blokknyomtató, Blokkok NAV-állapottal, Blokk tartalma beállítás, belső blokkszám, Kassza-tablet Termékek fül, nem jelentkeztet ki tétlenség után.",
-  "pub_date": "2026-12-20T14:42:21.922Z",
+  "version": "0.24.0",
+  "notes": "Rendezvény üzemmód, kedvezmény a Kasszában, készletfoglalás megrendeléshez, nyereség termékenként, selejtezési jegyzőkönyv, karbantartási emlékeztető, mentés titkosítása.",
+  "pub_date": "2026-12-22T21:03:08.921Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySG1wVjRHNHI3V0hyQUY1L1lUNHMxK0tZSkRWUGo3dmk5bS9uOVV1UmFaM2RaQTFTVmtxenlJb1JTZjQ0Y1RLdGZsMXY2U3ZuOEsrc2hHSE91a0hzckE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc3NzQwCWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjIzLjAuYXBwLnRhci5nego3SnNzZ3ZVS1ljeUljTmQ2KzJyZFA2dTdMdDRWbWhoSVlaU1dBT1dYOGEzL3RudXJyUzZKck1lWUJlTTVXRm5XSjMwK2VqTnZLMGpPTkJpeW53S2RBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.23.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySG9ia1B1RVJBcEJETy9VcXdjMTdGMFBTZ0JRb2xIcElkVTVvbWdUU25wOXZNTXJmUjRUWUFhRFBiQXBVdmk2L2k4UDVYMXlGR1diL2VFYlpYVmIxZXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTczMzg3CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjI0LjAuYXBwLnRhci5negoydnlEWTdJRUdpRHBXY0xCOGdwaGZJRE1LZlBpSjhXUmFybm5VeXVkb0ZNbXpubTBMazY1bEh4UHJJSG5XNUFVU1dPeGkweDVla2VxUXNhdXE1ejlCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.24.0.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySG1wVjRHNHI3V0hyQUY1L1lUNHMxK0tZSkRWUGo3dmk5bS9uOVV1UmFaM2RaQTFTVmtxenlJb1JTZjQ0Y1RLdGZsMXY2U3ZuOEsrc2hHSE91a0hzckE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc3NzQwCWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjIzLjAuYXBwLnRhci5nego3SnNzZ3ZVS1ljeUljTmQ2KzJyZFA2dTdMdDRWbWhoSVlaU1dBT1dYOGEzL3RudXJyUzZKck1lWUJlTTVXRm5XSjMwK2VqTnZLMGpPTkJpeW53S2RBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.23.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySG9ia1B1RVJBcEJETy9VcXdjMTdGMFBTZ0JRb2xIcElkVTVvbWdUU25wOXZNTXJmUjRUWUFhRFBiQXBVdmk2L2k4UDVYMXlGR1diL2VFYlpYVmIxZXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTczMzg3CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjI0LjAuYXBwLnRhci5negoydnlEWTdJRUdpRHBXY0xCOGdwaGZJRE1LZlBpSjhXUmFybm5VeXVkb0ZNbXpubTBMazY1bEh4UHJJSG5XNUFVU1dPeGkweDVla2VxUXNhdXE1ejlCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.24.0.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHBKVUQvWWpIUytWRFR2WWlwaFJ2MXd6Mi9kc2ZFcnVWcjBERjJSK1k0UzVpSENrdC9QWklQWFNzbk9EYjBvV3MrQTUvRU9KWmpTRVZ4OHRMbHo0UHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc3NzQxCWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4yMy4wLXRlbGVwaXRvLmV4ZQpob2hjUUR6SkgwcHRwNU41WHZwRmU3bEpwemhnNTQ2ZHMxWktubTgrakdwRXRLeUZwUnU2TDhhRFlETHdhOXA2Vk1uUkRwb2lmbnF3OE1jbjlqZVhBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.23.0-telepito.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHJ1aXpwaVZ2N0l4SEdsVnhsNWkwMmNKVFN3OE5UbVFHdVQ3WURjbis0bWtyemxJeGVHeDJhL05oNnlZRDNuWEIvbXNDQnhjbXVkMitWaytUbTNOQUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTczMzg4CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4yNC4wLXRlbGVwaXRvLmV4ZQpQR1ZvVVEyak9PUE9GQWdMMG1jUkRmdVEzdDhOVjJEUU82VkxPM1dmRWdTdlJNdzBpUXRmVDNKcTJYd3BIS000NmdYQzAyZm1ucVgxekdnakwrWVlEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.24.0-telepito.exe"
     }
   }
 }
