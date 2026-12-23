@@ -1,19 +1,19 @@
 {
-  "version": "0.26.0",
-  "notes": "Megrendelések táblanézetben, alapanyagok korábbi árai, 30 napos előrejelzés, biztonsági és kényelmi javítások.",
-  "pub_date": "2026-12-23T12:15:15.967Z",
+  "version": "0.27.0",
+  "notes": "Új: címkesablonok, védett Napló régi és új értékkel, PDA-beolvasás Wi-Fi-kiesés közben, részszállítás a Beszerzésben, mentett szűrők. Frissítés előtt készíts friss mentést.",
+  "pub_date": "2026-12-23T14:24:30.790Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHNJekFnSzNOeFljS1RCOGdUcGRYZHRweVdzRlVpdEt3L2lQQ0Y3aVVZNHVYald2RGl5ZFB1U3doVXgydkwvbXJBbHIxQUdJbFVaT21EZmo2RmQ5QkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI4MTE0CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjI2LjAuYXBwLnRhci5negpnMEhpNHc2dEJ6S05lclBDSlhaRzVNY1czVDZla2FiWkNhRUc2ZU93d2x1aFFubEdwQlhOWUU0bEdTOWI4TEs1UHpLWEpGcEs2bTZNSHdRZUJPZGZDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.26.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGphclR6YXZHbXh0OEJRaUZ5dUI5Zk9iemFRaTFKaFVhOHlvRFBzTjdGclhlaUNzVVNaUjBvSjRBNVc2MGZTVEpCMEpkVnloeGtRSEtET083NUtnZWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1ODY5CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjI3LjAuYXBwLnRhci5negpFdFBVM2JBZHkvQ1BhU1N6OWNlZnlWTlJTMk82MVBCb1VMYVVKTituSGhpd3Y3dTdOSjdOZnVyZG84QVhEYzRvbWZHdXZSWjc2UHZzQTZuQng5elNEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.27.0.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHNJekFnSzNOeFljS1RCOGdUcGRYZHRweVdzRlVpdEt3L2lQQ0Y3aVVZNHVYald2RGl5ZFB1U3doVXgydkwvbXJBbHIxQUdJbFVaT21EZmo2RmQ5QkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI4MTE0CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjI2LjAuYXBwLnRhci5negpnMEhpNHc2dEJ6S05lclBDSlhaRzVNY1czVDZla2FiWkNhRUc2ZU93d2x1aFFubEdwQlhOWUU0bEdTOWI4TEs1UHpLWEpGcEs2bTZNSHdRZUJPZGZDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.26.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySGphclR6YXZHbXh0OEJRaUZ5dUI5Zk9iemFRaTFKaFVhOHlvRFBzTjdGclhlaUNzVVNaUjBvSjRBNVc2MGZTVEpCMEpkVnloeGtRSEtET083NUtnZWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1ODY5CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjI3LjAuYXBwLnRhci5negpFdFBVM2JBZHkvQ1BhU1N6OWNlZnlWTlJTMk82MVBCb1VMYVVKTituSGhpd3Y3dTdOSjdOZnVyZG84QVhEYzRvbWZHdXZSWjc2UHZzQTZuQng5elNEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.27.0.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySG9MbVFFZ0VJSGxPaW44ZVYxUFUwSEcwYjcvVlNrcXRodHlvUjNvOXF2akFNc3QrUldFd0hIY1hHNUNmRW9ZbDRSU0hLd1hnbUIxOEJ6ZlZEQWI4R1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI4MTE1CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4yNi4wLXRlbGVwaXRvLmV4ZQpjUmg5NHZTai9oRXRoSTFyN3RrT0dWdGxxeHcrLzBMYXAxN3NGY05kcjV0QmIwWjBIWFNOenBBaVNxUkpicW0veHFQK3NZaHIyRURHeURocCtxTytDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.26.0-telepito.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySG55ZDl3WVh6WlorSnd3aG8zWG9obEZBNVdEaVhSclNUdjdhRXo2ZVlhbkczbXNiM1hIU1NNZG8vbjROWExrNGt5NW9HMEh2Y3JmSmkybEJlYVhCQ2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDM1ODcwCWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4yNy4wLXRlbGVwaXRvLmV4ZQpDZ29GenJSNVd3WUNhc21Ydkh0RzJyMjZEYi9qRGJHUVZHSTJsQUtjb1BOTEVSRS9BZnEyMHdyVEgzT0ZCRXBVV3FyallBQWM2eWxOS2dISUhmVzBEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.27.0-telepito.exe"
     }
   }
 }
