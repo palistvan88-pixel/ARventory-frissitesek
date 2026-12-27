@@ -1,6 +1,6 @@
 {
   "version": "0.30.3",
-  "notes": "Webshop próbaüzemben (Bővített), webes rendelés összekészítése PDA-n, ellenőrzött mentések, pontosabb árkeresés.",
+  "notes": "Frissítés előtt készíts teljes mentést kézzel. Újdonságok: webshop próbaüzemben (Bővített csomag); webes rendelés összekészítése a PDA-n; a program minden mentést visszaolvas és ellenőriz; pontosabb árkeresés. Az új mentést régebbi programba nem lehet visszatölteni, ezért minden gépedet frissítsd.",
   "pub_date": "2026-12-27T14:22:15.844Z",
   "platforms": {
     "darwin-aarch64": {
