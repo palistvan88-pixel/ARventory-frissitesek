@@ -1,19 +1,19 @@
 {
-  "version": "0.31.0",
-  "notes": "Új: Egyedi nyomatok – póló, pulóver, kapucnis pulcsi, bögre és hűtőmágnes tervezése 3D-ben (Bővített csomag). Szublimációs nyomtatás közvetlenül a programból, több nyomattal egy lapon. PIN-t cserélni csak a jelenlegi PIN megadásával lehet. Macen a Nyomtató hozzáadása ablak azonnal megnyílik.",
-  "pub_date": "2026-12-31T12:13:57.040Z",
+  "version": "0.31.3",
+  "notes": "Új: a Minden cikk oldalon több cikk jelölhető ki, archiválható vagy törölhető egyszerre. Külföldi beszállító országgal és szabad formájú címmel. Változatok létrehozásakor mindegyikhez megadható a saját gyári kódja. Windowson a nyomtatók listája azonnal megjelenik akkor is, ha egy hálózati nyomtató nem elérhető.",
+  "pub_date": "2026-12-31T15:36:46.157Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySG92WmpFbHVtK08xNnBYT3htQjcxZEJ1Vzh5THBEMFdVODBFYjFwUzdZTkxFNlJhQ1lrWUY2WnlIMjh6Q1N3YkYwaTd2ZVNSNHJ2QlMvM2FtSXNubUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE5MjM1CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjMxLjAuYXBwLnRhci5negpRWUdKcXg1bjBiWENJc25OWGlIWXM3Y0R0VXY1L2d3LzRGTmRmYUFsV01yMXJpdnc5UWc0RWE2K2had2c1NHNqVGRlZ09rUlR5RmNCcnVtemVkM3pBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.31.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHBRbHJ5ZldIVWxMYzdmUEttQVNXRStxWENzeDJIdHkvaHVLRll2TzFubnRPTEVXcFJmMWRuNldKbnpBSUhIOEVnbzhWQnQyM0dKM3lSM1VUL2lhNWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMxNDA0CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjMxLjMuYXBwLnRhci5negpqQXN1L25peWZRZ0xLbEtIaHhZL1N1QlZEVkVzbUpGbUdwWjBUdjFVZE54MlBOSnpWY0FQYTJKMERUKzBkNG1lMFlOamJkWCtCZXluVzRyK1dLMGpCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.31.3.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySG92WmpFbHVtK08xNnBYT3htQjcxZEJ1Vzh5THBEMFdVODBFYjFwUzdZTkxFNlJhQ1lrWUY2WnlIMjh6Q1N3YkYwaTd2ZVNSNHJ2QlMvM2FtSXNubUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE5MjM1CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjMxLjAuYXBwLnRhci5negpRWUdKcXg1bjBiWENJc25OWGlIWXM3Y0R0VXY1L2d3LzRGTmRmYUFsV01yMXJpdnc5UWc0RWE2K2had2c1NHNqVGRlZ09rUlR5RmNCcnVtemVkM3pBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.31.0.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHBRbHJ5ZldIVWxMYzdmUEttQVNXRStxWENzeDJIdHkvaHVLRll2TzFubnRPTEVXcFJmMWRuNldKbnpBSUhIOEVnbzhWQnQyM0dKM3lSM1VUL2lhNWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMxNDA0CWZpbGU6QVJ2ZW50b3J5LU1hYy0wLjMxLjMuYXBwLnRhci5negpqQXN1L25peWZRZ0xLbEtIaHhZL1N1QlZEVkVzbUpGbUdwWjBUdjFVZE54MlBOSnpWY0FQYTJKMERUKzBkNG1lMFlOamJkWCtCZXluVzRyK1dLMGpCUT09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Mac-0.31.3.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHFGNExESWx0LytWbk9FNG5ra0xHYlJMOUM4eTlOQnJiVzJNdGM4eFgrc1dCelZLdFFHS3lsdHFNajBWRFJlR20vTVNqMkVkWFhuNFpWZ3JoQlM2UFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE5MjM2CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4zMS4wLXRlbGVwaXRvLmV4ZQpYTTJFeFZuRmlGOUx4UE1WRTdSYXFjZkY0SEFVVi8wK3VMc05iTFcxaWFsZjcwc2RDbUN6UUExOWw1V2RVN1Q4NE92REEwNGV6ejFjWG1KNnNWL2NBZz09Cg==",
-      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.31.0-telepito.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSc0lMd3c2NmpySHFlKzlsSzdrclJRSHIrVFh0VmduQkNvdkNmWEtEYm43YWF2bENNeWJFNVlDdkZMNk9iUlJYekJPRmduSDZHRDJ1djc1ZHFxZUptQjh3QXBHSnRSN1FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMxNDA1CWZpbGU6QVJ2ZW50b3J5LVdpbmRvd3MtMC4zMS4zLXRlbGVwaXRvLmV4ZQptNkhVVkFYV2NNalRJOC8xOWVDNDBBUEJnSHB0UjhjSXloYkw3Z3NlcTRraWJadHNQQ1RPWVRWVS9wZE05V2plWmFtUVFxeXhubFJqc2M4aGVPUEFBZz09Cg==",
+      "url": "https://raw.githubusercontent.com/palistvan88-pixel/ARventory-frissitesek/main/asztali/ARventory-Windows-0.31.3-telepito.exe"
     }
   }
 }
